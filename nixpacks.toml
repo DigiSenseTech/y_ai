@@ -1,0 +1,10 @@
+# nixpacks.toml
+
+[phases.setup]
+cmds = ["npm i"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm run start"
